@@ -1,4 +1,4 @@
-# E-commerce Spring Boot (minimal)
+# E-commerce Spring Boot 
 
 
 Requirements: Java 17, Maven, MySQL
